@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="190dp"
+    android:viewportWidth="320"
+    android:viewportHeight="190">
+
+    <!-- Wooden hanging rod -->
+    <path
+        android:fillColor="#8A5A36"
+        android:pathData="M24,14h272a4,4 0 0,1 4,4v0a4,4 0 0,1 -4,4h-272a4,4 0 0,1 -4,-4v0a4,4 0 0,1 4,-4z" />
+
+    <!-- Twine hangers -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M110,22V52 M210,22V52"
+        android:strokeColor="#C9A063"
+        android:strokeWidth="3" />
+
+    <!-- Hanging sausage body -->
+    <path
+        android:fillColor="#8E3A34"
+        android:pathData="M86,48h148a26,26 0 0,1 26,26v0a26,26 0 0,1 -26,26h-148a26,26 0 0,1 -26,-26v0a26,26 0 0,1 26,-26z" />
+
+    <!-- Sausage top highlight -->
+    <path
+        android:fillAlpha="0.6"
+        android:fillColor="#A94A42"
+        android:pathData="M71,48h178a11,11 0 0,1 11,11v0a11,11 0 0,1 -11,11h-178a11,11 0 0,1 -11,-11v0a11,11 0 0,1 11,-11z" />
+
+    <!-- Marbling dots -->
+    <path
+        android:fillColor="#F1DFD0"
+        android:pathData="M90,68a5,5 0 1,0 10,0a5,5 0 1,0 -10,0 M126,82a4,4 0 1,0 8,0a4,4 0 1,0 -8,0 M160,64a5,5 0 1,0 10,0a5,5 0 1,0 -10,0 M191,84a4,4 0 1,0 8,0a4,4 0 1,0 -8,0 M220,68a5,5 0 1,0 10,0a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#E6C9B5"
+        android:pathData="M107,90a3,3 0 1,0 6,0a3,3 0 1,0 -6,0 M177,90a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+
+    <!-- Twine curve across sausage -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60,74 Q120,66 160,76 Q200,86 260,74"
+        android:strokeAlpha="0.7"
+        android:strokeColor="#D9C3A0"
+        android:strokeWidth="2" />
+
+    <!-- Cross-section slice -->
+    <path
+        android:fillColor="#7E2F2B"
+        android:pathData="M138,152a22,22 0 1,0 44,0a22,22 0 1,0 -44,0" />
+    <path
+        android:fillColor="#B2504A"
+        android:pathData="M141,152a19,19 0 1,0 38,0a19,19 0 1,0 -38,0" />
+    <path
+        android:fillColor="#F4E3D4"
+        android:pathData="M148,146a4,4 0 1,0 8,0a4,4 0 1,0 -8,0 M162,156a4,4 0 1,0 8,0a4,4 0 1,0 -8,0 M153,160a3,3 0 1,0 6,0a3,3 0 1,0 -6,0 M165,144a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M138,152a22,22 0 1,0 44,0a22,22 0 1,0 -44,0"
+        android:strokeColor="#EDE0CF"
+        android:strokeWidth="3" />
+
+    <!-- Peppercorn, herb leaf, and twine curl -->
+    <path
+        android:fillColor="#9B8F3A"
+        android:pathData="M226,150a4,4 0 1,0 8,0a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#5F8A4A"
+        android:pathData="M226,146q-6,-8 2,-12q4,6 -2,12z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M244,152q10,-10 18,0"
+        android:strokeColor="#C9A063"
+        android:strokeWidth="2" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "Sušení masa",
+  "description": "Kalkulačka úbytku váhy při sušení masa a uzenin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

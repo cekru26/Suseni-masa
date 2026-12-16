@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sušení masa</string>
+    <string name="hero_title">Kalkulačka sušení masa</string>
+    <string name="hero_subtitle">Kolik má maso vážit, až bude hotové</string>
+    <string name="hero_content_description">Visící sušená uzenina</string>
+
+    <string name="label_meat_type">Druh masa</string>
+    <string name="hint_meat_type">Orientační hodnoty úbytku, upravte podle svého receptu.</string>
+    <string name="label_initial_weight">Váha před sušením</string>
+    <string name="placeholder_initial_weight">např. 1000</string>
+    <string name="unit_grams">g</string>
+    <string name="unit_percent">%</string>
+
+    <string name="label_target_loss_prefix">Požadovaný úbytek:</string>
+    <string name="slider_content_description">Úbytek v procentech</string>
+
+    <string name="result_label">Cílová váha po sušení</string>
+    <string name="result_placeholder_dash">–</string>
+    <string name="result_enter_weight">Zadejte váhu masa</string>
+    <string name="result_evaporate_format">musí se odpařit %1$s g (%2$s %%)</string>
+
+    <string name="label_current_weight">Kontrola: aktuální váha</string>
+    <string name="placeholder_current_weight">zvažte maso teď</string>
+    <string name="status_nothing_entered">Zatím nic zadáno.</string>
+    <string name="status_enter_current_weight">Zadejte aktuální váhu pro kontrolu.</string>
+    <string name="status_done_format">Hotovo! Úbytek %1$s %%.</string>
+    <string name="status_progress_format">Zatím %1$s %%, zbývá ještě %2$s g.</string>
+    <string name="hint_current_weight">Vypočítá, kolik % už maso ztratilo a kolik gramů ještě zbývá.</string>
+</resources>
